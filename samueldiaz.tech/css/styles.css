@@ -96,7 +96,8 @@ main:focus {
     margin: 0 auto;
 }
 
-h2 {
+h2,
+.credential-card h3 {
     font-size: clamp(2rem, 5vw, 3rem);
     line-height: 1.1;
     letter-spacing: -0.035em;
@@ -280,17 +281,6 @@ header {
     font-weight: 600;
     letter-spacing: 0.025em;
     backdrop-filter: blur(8px);
-}
-
-#home .hero-focus span + span::before {
-    content: "";
-    display: inline-block;
-    width: 4px;
-    height: 4px;
-    margin-right: 0.9rem;
-    vertical-align: middle;
-    background: var(--color-accent);
-    border-radius: 50%;
 }
 
 /* About */
@@ -565,13 +555,6 @@ header {
 
 #credentials .container {
     width: min(1340px, 100%);
-}
-
-.credential-card h3 {
-    font-size: clamp(2rem, 5vw, 3rem);
-    line-height: 1.1;
-    letter-spacing: -0.035em;
-    margin: 0 0 2.5rem;
 }
 
 .credential-grid {
@@ -1113,7 +1096,7 @@ footer p {
         text-align: center;
     }
 
-    .credential-grid > div {
+    .credential-grid > .credential-card {
         flex: none;
         width: 100%;
         max-width: 600px;
@@ -1159,10 +1142,6 @@ footer p {
     #projects .project p {
         margin: 0.75rem 0;
         line-height: 1.5;
-    }
-
-    #projects .btn {
-        margin-top: 0.5rem;
     }
 
     #experience .company-heading,
